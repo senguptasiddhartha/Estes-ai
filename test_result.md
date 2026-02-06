@@ -299,18 +299,14 @@ frontend:
 metadata:
   created_by: "main_agent"
   version: "1.0"
-  test_sequence: 0
+  test_sequence: 1
   run_ui: false
 
 test_plan:
-  current_focus:
-    - "User Authentication (Login/Signup)"
-    - "Text Extraction (OCR from images using Gemini Vision)"
-    - "AI Content Generation (Summary, Flashcards, Quiz)"
-    - "Study Sets Management (Create, Read, Delete)"
+  current_focus: []
   stuck_tasks: []
-  test_all: true
-  test_priority: "high_first"
+  test_all: false
+  test_priority: "completed"
 
 agent_communication:
   - agent: "main"
